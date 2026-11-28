@@ -444,7 +444,7 @@ button[title="Open chat agent"] {
 }
 
 button[title="Open chat agent"]::before {
-  content: "Otevrit chatbot" !important;
+  content: "Otevřít chatbot" !important;
   position: absolute !important;
   top: 0 !important;
   left: 0 !important;
@@ -459,7 +459,7 @@ button[title="Close chat agent"] {
 }
 
 button[title="Close chat agent"]::before {
-  content: "Zavrit chatbot" !important;
+  content: "Zavřít chatbot" !important;
   position: absolute !important;
   top: 0 !important;
   left: 0 !important;
@@ -485,7 +485,7 @@ button[label="Start new chat"] span,
 
 button[label="Start new chat"]::before,
 #vfrc-start-chat::before {
-  content: "Zacit novy chat" !important;
+  content: "Začít nový chat" !important;
   position: absolute !important;
   left: 50% !important;
   top: 50% !important;
@@ -512,7 +512,7 @@ button[label="Cancel"] span {
 }
 
 button[label="Cancel"]::before {
-  content: "Zavrit" !important;
+  content: "Zavřít" !important;
   position: absolute !important;
   left: 50% !important;
   top: 50% !important;
@@ -559,7 +559,7 @@ div.t1cwqp2::after,
 div.t1cwqp1::after,
 div[class^="t1cwqp"]::after,
 div[class*="t1cwqp"]::after {
-  content: "Chat byl ukoncen" !important;
+  content: "Chat byl ukončen" !important;
   visibility: visible !important;
   color: #5F7CA0 !important;
   font-family: "Open Sans", Arial, sans-serif !important;
