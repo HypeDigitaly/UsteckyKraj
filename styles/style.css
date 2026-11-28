@@ -117,6 +117,21 @@
   z-index: 10000 !important; /* Higher than launcher to prevent overlap */
 }
 
+/* === FIX: header disappears / footer jumps up after the first AI reply ===
+   The hidden "more menu" (and prompt) sit below the chat, pushed out with
+   translateY, so .vfrc-chat is ~64 px taller inside than it looks.
+   overflow:hidden still lets JavaScript scroll a box, and the widget's
+   "scroll to the new message" call scrolls .vfrc-chat by those 64 px:
+   the header slides out at the top and an empty strip shows under the footer.
+   overflow:clip cuts the overflow off without making the box scrollable,
+   so nothing can scroll it. The hidden line is a fallback for old browsers. */
+.vfrc-chat__container,
+.vfrc-chat__container-inner,
+.vfrc-chat {
+  overflow: hidden !important;
+  overflow: clip !important;
+}
+
 /* === MOBILE Z-INDEX FIX === */
 /* On mobile, ensure the chat widget is above the launcher button */
 @media (max-width: 768px) {
